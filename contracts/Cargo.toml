@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["yield_vault", "zap", "options"]
+members = ["yield_vault", "zap", "options", "clmm_core", "strategies/auto_compounder", "zk_verifier"]
 
 [profile.release]
 opt-level = "z"
